@@ -1,0 +1,42 @@
+sku_id,medicine,category,base_weekly_demand,shelf_life_days,unit_cost,mrp,criticality,pack_size,moq
+SKU001,Amoxicillin 500mg,Antibiotics,34.1,750,11.6,15.66,High,10,100
+SKU002,Azithromycin 500mg,Antibiotics,63.5,660,14.2,19.17,High,10,250
+SKU003,Cefixime 200mg,Antibiotics,22.6,540,9.91,13.38,High,10,160
+SKU004,Ciprofloxacin 500mg,Antibiotics,28.8,780,8.27,11.16,High,10,160
+SKU005,Doxycycline 100mg,Antibiotics,37.7,900,8.72,11.77,High,10,150
+SKU006,Metronidazole 400mg,Antibiotics,19.9,570,15.99,21.59,High,10,130
+SKU007,Paracetamol 650mg,Analgesic/Antipyretic,75.9,1020,3.5,4.73,Medium,15,210
+SKU008,Ibuprofen 400mg,Analgesic/Antipyretic,95.0,960,1.86,2.51,Medium,15,150
+SKU009,Diclofenac 50mg,Analgesic/Antipyretic,71.7,1020,1.6,2.16,Medium,15,330
+SKU010,Aceclofenac 100mg,Analgesic/Antipyretic,42.0,810,2.99,4.04,Medium,15,330
+SKU011,Cetirizine 10mg,Antihistamine,28.0,720,5.21,7.03,Low,10,100
+SKU012,Levocetirizine 5mg,Antihistamine,25.8,960,2.8,3.78,Low,10,160
+SKU013,Fexofenadine 120mg,Antihistamine,31.1,930,5.96,8.05,Low,10,190
+SKU014,Montelukast 10mg,Antihistamine,44.9,1020,5.88,7.94,Low,10,130
+SKU015,Metformin 500mg,Antidiabetic,34.0,900,16.78,22.65,High,10,110
+SKU016,Glimepiride 2mg,Antidiabetic,25.6,360,185.61,250.57,High,10,120
+SKU017,Sitagliptin 100mg,Antidiabetic,47.6,870,29.06,39.23,High,10,130
+SKU018,Insulin Glargine 100IU,Antidiabetic,34.4,630,298.88,403.49,High,10,220
+SKU019,Amlodipine 5mg,Cardiac,34.1,870,8.64,11.66,High,10,220
+SKU020,Atorvastatin 10mg,Cardiac,33.5,750,3.67,4.95,High,10,90
+SKU021,Telmisartan 40mg,Cardiac,45.1,990,9.22,12.45,High,10,100
+SKU022,Metoprolol 50mg,Cardiac,45.0,900,7.01,9.46,High,10,200
+SKU023,Clopidogrel 75mg,Cardiac,36.7,810,6.46,8.72,High,10,130
+SKU024,Pantoprazole 40mg,Gastro,24.9,1080,9.19,12.41,Medium,10,90
+SKU025,ORS Sachet,Gastro,31.7,720,2.53,3.42,Medium,10,240
+SKU026,Domperidone 10mg,Gastro,39.4,960,10.1,13.63,Medium,10,250
+SKU027,Ondansetron 4mg,Gastro,58.3,960,11.12,15.01,Medium,10,160
+SKU028,Racecadotril 100mg,Gastro,32.3,780,4.54,6.13,Medium,10,240
+SKU029,Salbutamol Inhaler,Respiratory,12.0,630,143.94,194.32,High,5,65
+SKU030,Dextromethorphan Syrup,Respiratory,17.9,540,174.8,235.98,High,5,115
+SKU031,Budesonide Inhaler,Respiratory,18.3,600,219.63,296.5,High,5,75
+SKU032,Ambroxol Syrup,Respiratory,38.5,390,186.83,252.22,High,5,95
+SKU033,Vitamin D3 60k,Vitamins,53.2,1020,1.59,2.15,Low,15,120
+SKU034,Vitamin C 500mg,Vitamins,67.0,960,4.46,6.02,Low,15,150
+SKU035,B-Complex,Vitamins,33.0,1020,1.72,2.32,Low,15,165
+SKU036,Iron-Folic Acid,Vitamins,43.6,870,7.48,10.1,Low,15,210
+SKU037,Calcium 500mg,Vitamins,46.3,750,5.14,6.94,Low,15,375
+SKU038,Clotrimazole Cream,Dermatology,20.1,540,68.23,92.11,Low,5,45
+SKU039,Betamethasone Cream,Dermatology,49.9,690,68.67,92.7,Low,5,120
+SKU040,Mupirocin Ointment,Dermatology,8.5,840,77.17,104.18,Low,5,60
+SKU041,Calamine Lotion,Dermatology,15.6,870,53.16,71.77,Low,5,75
